@@ -254,12 +254,12 @@ const Home = () => {
               </div>
             ) : (
               <div className="hidden sm:flex items-center gap-2 pl-2 border-l border-slate-200">
-                <SignInButton mode="modal">
+                <SignInButton mode="modal" forceRedirectUrl="/" fallbackRedirectUrl="/">
                   <button className="rounded-full px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
                     Sign in
                   </button>
                 </SignInButton>
-                <SignUpButton mode="modal">
+                <SignUpButton mode="modal" forceRedirectUrl="/" fallbackRedirectUrl="/">
                   <button className="rounded-full bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 transition shadow-sm">
                     Sign up
                   </button>
